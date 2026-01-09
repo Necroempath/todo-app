@@ -13,7 +13,7 @@ interface TodoItem {
   standalone: true,
   templateUrl: './todo.html',
   styleUrls: ['./todo.css'],
-  imports: [CommonModule, FormsModule] // 👈 CommonModule ОБЯЗАТЕЛЕН
+  imports: [CommonModule, FormsModule]
 })
 export class TodoComponent implements OnInit {
 
