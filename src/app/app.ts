@@ -1,11 +1,15 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
+import { TodoComponent } from './todo/todo';
+import { bootstrapApplication } from '@angular/platform-browser';
 
 @Component({
   selector: 'app-root',
-  imports: [],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrls: ['./app.css'],
+  standalone: true,
+  imports: [TodoComponent]
 })
-export class App {
-  protected readonly title = signal('todo-app');
-}
+export class App {}
+
+bootstrapApplication(App)
+  .catch(err => console.error(err));
